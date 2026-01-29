@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Hero3
+  m_Controller: {fileID: 9100000, guid: a30b5d5574a7ffd4cad12d7204f85e22, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 27d1d7c845b5da240b9a038875b7e42b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 75be1b4d363b60545b30b7b72a2f6f10, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 66c0e418d02e220469444ee07b0afd7a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a1157eb43b5e10f45a629c749b56418f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5f83dd5de2137df4084394f5ea2697a6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3904efba5a3787848af8a55309a017a0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e4976e421d2624741aec1a93c003545e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 24325163a43f13f45bdc82a66c6aac81, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e6f91d655c5d7d34eb7602934d585d8a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ed661c20a07ae3948a3afc30dd6dec1b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4acec78b3219585458f67f13c0b34b76, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0dedfebe0bbb79246b8ef49db4d311c2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fb79cf8cede78bf47a6dab1accab8898, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8c4273a8cee369b428990a2770c1f522, type: 2}

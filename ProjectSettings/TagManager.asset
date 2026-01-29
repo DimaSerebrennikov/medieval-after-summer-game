@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Hero
+  - Ground
+  - myMask
+  - ForMyMask1
+  - LandscapeCanvas
+  - LandscapeCanvas2
+  - HeroPoop
+  - EnemyPoop
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Hero
+  - Enemy
+  - CameraEnemy
+  - CameraHero
+  - CameraGlobal
+  - CameraJump
+  - LayerForRain
+  - LayerForRain2
+  - RainHero
+  - RainEnemy
+  - Poop
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: MaskN2
+    uniqueID: 2578828249
+    locked: 0
